@@ -52,13 +52,13 @@ Check the Supabase dashboard to confirm the row was inserted
 
 # API Endpoints
 
-# `GET /api/pokemon/:name`
+ `GET /api/pokemon/:name`
 Fetches Pokémon data from the external PokeAPI.
 
-# `GET /api/favorites`
+ `GET /api/favorites`
 Returns all saved favorite Pokémon from the Supabase database, ordered newest first.
 
-# `POST /api/favorites`
+`POST /api/favorites`
 Saves a Pokémon to the favorites list in Supabase.
 
 # Known Bugs
