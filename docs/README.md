@@ -62,12 +62,12 @@ Returns all saved favorite Pokémon from the Supabase database, ordered newest f
 Saves a Pokémon to the favorites list in Supabase.
 
 # Known Bugs
-- Duplicate favorites are allowed the same Pokémon can be saved multiple times
-- No way to delete a favorite from the UI yet 
+Duplicate favorites are allowed the same Pokémon can be saved multiple times
+No way to delete a favorite from the UI yet 
 
 # Future Plans
-- Add a DELETE favorite endpoint and a remove button in the UI
-- Add a type filter on the home page to browse Pokémon by type
-- Add user accounts so favorites are tied to individual users
-- Add Pokémon comparison feature (side-by-side stat charts)
-- Add pagination to the favorites list
+Add a DELETE favorite endpoint and a remove button in the UI
+Add a type filter on the home page to browse Pokémon by type
+Add user accounts so favorites are tied to individual users
+Add Pokémon comparison feature (side-by-side stat charts)
+Add pagination to the favorites list
