@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PokéExplorer - Pokédex</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="pokedex.html">Pokédex</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="content">
+    <h1>Pokédex</h1>
+
+    <!-- Search -->
+    <div class="search-row">
+      <input type="text" id="search-input" placeholder="Enter Pokémon name e.g. charizard" />
+      <button onclick="searchPokemon()">Search</button>
+    </div>
+    <div id="error-msg"></div>
+
+    <!-- Result card -->
+    <div id="pokemon-result">
+      <div class="poke-header">
+        <img id="poke-sprite" src="" alt="sprite" />
+        <div>
+          <h2 id="poke-name"></h2>
+          <p id="poke-meta"></p>
+          <div id="poke-types" style="margin-top:6px"></div>
+        </div>
+      </div>
+      <!-- Chart.js stat chart: JS Library #2 -->
+      <canvas id="stat-chart" height="80" style="margin-bottom:16px"></canvas>
+      <button class="btn" onclick="saveFavorite()">⭐ Save to Favorites</button>
+      <p id="save-msg" style="font-size:12px;color:green;margin-top:6px"></p>
+    </div>
+
+    <!-- Favorites table -->
+    <h2 style="margin-top:32px">My Favorites</h2>
+    <div id="favorites-container"><p style="font-size:13px;color:#888">Loading...</p></div>
+  </div>
+
+  <script src="pokedex.js"></script>
+</body>
+</html>

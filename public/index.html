@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>PokéExplorer</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="pokedex.html">Pokédex</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <div class="content">
+    <h1>Welcome to PokéExplorer</h1>
+    <p style="font-size:14px;color:#555;margin-bottom:20px">
+      Search and explore Pokémon stats, types, and abilities. Powered by PokeAPI.
+    </p>
+
+    <!-- Swiper carousel: JS Library #1 -->
+    <div class="swiper" id="home-swiper">
+      <div class="swiper-wrapper" id="swiper-wrapper">
+        <div class="swiper-slide"><p style="color:white">Loading...</p></div>
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <h2>What can you do?</h2>
+    <ul style="font-size:14px;color:#444;line-height:2;padding-left:20px;margin-bottom:24px">
+      <li>Search any Pokémon by name on the <a href="pokedex.html" style="color:#1a56db">Pokédex</a> page</li>
+      <li>View base stats as a chart</li>
+      <li>Save favorite Pokémon to your list</li>
+      <li>Browse your saved favorites anytime</li>
+    </ul>
+
+    <!-- Favorites loaded from backend -->
+    <h2>Recently Saved Favorites</h2>
+    <div id="favorites-list"><p style="font-size:13px;color:#888">Loading...</p></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="home.js"></script>
+</body>
+</html>
